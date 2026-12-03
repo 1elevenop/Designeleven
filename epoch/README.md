@@ -62,7 +62,7 @@ Black is pure black for OLED screens at night. Light is creme paper with ink typ
 
 ## Mascot
 
-A sleepy 3D creature, recoloured to scarlet. It is decorative, at most one per screen: empty lists (snooze, bored, focused, happy, confused), Settings About (wave), the ring screen (alarmed, one short shake) and wake check (sleepy). The launcher icon is the mascot bust on black; the themed and status-bar icons are a flat head silhouette (see Logos).
+A sleepy 3D creature, recoloured to scarlet. It is decorative, at most one per screen: empty lists (snooze, bored, focused, happy, confused), Settings About (wave), the ring screen (alarmed, one short shake) and wake check (sleepy). The launcher icon is the mascot bust on black; the themed and status-bar icons are a flat head silhouette.
 
 ## Accessibility
 

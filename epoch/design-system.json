@@ -6,8 +6,9 @@
   "namespace": "Epoch",
   "libraries": [],
   "sections": {},
-  "groups": ["Logos", "Mascot"],
-  "assetGroups": {
+  "groups": [],
+  "assetGroups": {},
+  "removedAssetGroups": {
     "Logos": {"name": "Logos", "tile": "l", "order": ["epoch-mark-white.svg", "epoch-mark-black.svg", "epoch-icon.png"], "files": {
       "epoch-mark-white.svg": {"name": "epoch-mark-white.svg", "blob": "344ae29fe06d81564f248f7ac81a65eb", "size": 603, "type": "image/svg+xml"},
       "epoch-mark-black.svg": {"name": "epoch-mark-black.svg", "blob": "426eefd5679021df4d7bcbb8412ef226", "size": 603, "type": "image/svg+xml"},
@@ -26,5 +27,5 @@
   },
   "blobs": {},
   "docs": {"readme": "project/README.md", "sections": []},
-  "lastChange": {"by": "1elevenop", "at": "2026-11-26T23:10:00Z", "via": "Claude Code · 1elevenop/Epoch@e09eb43", "note": "First build from src/styles, core/theme.js and BLUEPRINT §10"}
+  "lastChange": {"by": "Jaydeep", "at": "2026-12-03T19:52:00Z", "via": "Claude chat", "note": "Removed the Logos and Mascot image groups"}
 }

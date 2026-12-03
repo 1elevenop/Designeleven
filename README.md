@@ -13,7 +13,7 @@ Permanent home for Jaydeep's design systems. Each folder holds one system.
 - `tokens.json` — colors, type, spacing, radius
 - `design-system.json` — system metadata
 - `components/` — one folder per component (`README.md` + `preview.html`) and a shared `bundle.css`
-- `fonts/`, `assets/` — where the system has them
+- `fonts/` — where the system has them
 
 ## Adding a new system
 
