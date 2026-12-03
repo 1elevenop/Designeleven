@@ -1,0 +1,50 @@
+<!-- @dsCard height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Deep Research — cover</title>
+<style>
+  html, body { margin: 0; }
+  .cover { position: relative; width: 960px; height: 300px; background: var(--paper); overflow: hidden; }
+  .art { position: absolute; left: 480px; top: 0; }
+  .mist { fill: var(--mist); }
+  .mist-deep { fill: var(--mist-deep); }
+  .ink { fill: var(--ink); }
+  .steel { fill: var(--steel); }
+  .hatch { stroke: var(--ink); stroke-width: 1; }
+  .topo { fill: none; stroke: var(--ink); stroke-width: var(--stroke-hair); }
+  .sq { rx: var(--radius-0); }
+  .text { position: absolute; left: 48px; bottom: 40px; width: 420px; display: flex; flex-direction: column; gap: 12px; }
+  .name { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: 88px; line-height: 0.95; letter-spacing: -0.02em; color: var(--ink); }
+  .tag { margin: 0; font-family: var(--font-sans); font-size: 14px; line-height: 1.4; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <!--
+    blocks: mist 320x300 slab (bleeds top/bottom) · ink 160x144 top-right (bleeds right) · mist-deep 160x156 under it · steel 64x48 bottom-right of mist (4 x space-4, 3 x space-4)
+    arrangement: one tall evidence slab with an ink and a mist-deep satellite stacked flush to the right edge
+    pattern: editorial, "rules, not shadows", topographic line art in the README imagery note -> five stroke-hair contour lines in ink crossing the mist slab and the ink block
+    scales: radius-0 on every block; sizes are multiples of space-4 (16px) and space-5 (24px); contour pitch 16px
+  -->
+  <svg class="art" width="480" height="300" viewBox="0 0 480 300" aria-hidden="true">
+    <defs>
+      <pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="hatch" x1="0" y1="0" x2="0" y2="8"/></pattern>
+    </defs>
+    <rect class="mist sq" x="0" y="0" width="320" height="300"/>
+    <rect class="ink sq" x="320" y="0" width="160" height="144"/>
+    <rect class="mist-deep sq" x="320" y="144" width="160" height="156"/>
+    <rect class="sq" x="320" y="144" width="160" height="156" fill="url(#h)" opacity="0.35"/>
+    <rect class="steel sq" x="256" y="252" width="64" height="48"/>
+    <path class="topo" d="M0 268 C 80 244, 140 196, 200 150 S 300 80, 330 48"/>
+    <path class="topo" d="M0 284 C 92 258, 156 210, 216 164 S 312 96, 340 64"/>
+    <path class="topo" d="M0 300 C 104 272, 172 224, 232 178 S 324 112, 350 80"/>
+    <path class="topo" d="M24 316 C 120 286, 188 238, 248 192 S 336 128, 360 96"/>
+    <path class="topo" d="M48 332 C 136 300, 204 252, 264 206 S 348 144, 370 112"/>
+  </svg>
+  <div class="text">
+    <h1 class="name">Deep<br>Research</h1>
+    <p class="tag">Self-explaining documents. Answer first, evidence beside it.</p>
+  </div>
+</div>
+</body>
+</html>

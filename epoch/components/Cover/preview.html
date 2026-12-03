@@ -1,0 +1,37 @@
+<!-- @dsCard height=288 -->
+<div class="cover">
+  <!--
+    blocks: text (creme / ink card 340x150), text-3 (card 360x150), accent (scarlet card 440x160, bleeding off the bottom); ground bg
+    arrangement: a staggered stack of three index cards, back to front, each a step lower and further left, from x = 500 to the right edge
+    pattern: the numbered file tab (the system's signature) on each card, staggered like --tab-x; one oversized Geist Mono "07" in bg clipped by the scarlet card, because the live numerals are Epoch's key moment
+    scales: cards r-md 12, tabs r-sm 8 (72x32, 16 showing), offsets s4 16 / s12 48 / s6 24 multiples; name 120px Geist Sans 500
+  -->
+  <svg class="art" viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+    <defs><clipPath id="cv-c"><rect x="500" y="148" width="440" height="160" rx="12"/></clipPath></defs>
+    <rect class="k-text tab" x="630" y="20" width="72" height="32"/>
+    <rect class="k-text card" x="600" y="36" width="340" height="150"/>
+    <rect class="k-mute tab" x="700" y="76" width="72" height="32"/>
+    <rect class="k-mute card" x="548" y="92" width="360" height="150"/>
+    <rect class="k-acc tab" x="780" y="132" width="72" height="32"/>
+    <rect class="k-acc card" x="500" y="148" width="440" height="160"/>
+    <text class="numeral" x="524" y="334" clip-path="url(#cv-c)">07</text>
+  </svg>
+  <div class="name-block">
+    <div class="name">Epoch</div>
+    <div class="tagline">Exact, quiet, unhurried. An offline alarm, timer and focus app.</div>
+  </div>
+</div>
+<style>
+  html, body { margin: 0; background: var(--bg); }
+  .cover { position: relative; width: 960px; height: 288px; overflow: hidden; background: var(--bg); }
+  .art { position: absolute; inset: 0; }
+  .k-text { fill: var(--text); }
+  .k-mute { fill: var(--text-3); }
+  .k-acc { fill: var(--accent); }
+  .card { rx: var(--r-md); }
+  .tab { rx: var(--r-sm); }
+  .numeral { fill: var(--bg); font-family: var(--font-mono); font-size: 220px; font-weight: 400; letter-spacing: -0.02em; }
+  .name-block { position: absolute; left: 40px; bottom: 32px; max-width: 440px; }
+  .name { font-family: var(--font-sans); font-weight: 500; font-size: 120px; line-height: 0.92; letter-spacing: -0.03em; color: var(--text); }
+  .tagline { margin-top: 12px; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--text-2); }
+</style>

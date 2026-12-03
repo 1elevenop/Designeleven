@@ -1,0 +1,30 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {"v": 1, "at": "2026-11-26T23:10:00Z"},
+  "title": "Epoch",
+  "namespace": "Epoch",
+  "libraries": [],
+  "sections": {},
+  "groups": ["Logos", "Mascot"],
+  "assetGroups": {
+    "Logos": {"name": "Logos", "tile": "l", "order": ["epoch-mark-white.svg", "epoch-mark-black.svg", "epoch-icon.png"], "files": {
+      "epoch-mark-white.svg": {"name": "epoch-mark-white.svg", "blob": "344ae29fe06d81564f248f7ac81a65eb", "size": 603, "type": "image/svg+xml"},
+      "epoch-mark-black.svg": {"name": "epoch-mark-black.svg", "blob": "426eefd5679021df4d7bcbb8412ef226", "size": 603, "type": "image/svg+xml"},
+      "epoch-icon.png": {"name": "epoch-icon.png", "blob": "b04b266016792e9c1487e26ec240904f", "size": 644377, "type": "image/png"}
+    }},
+    "Mascot": {"name": "Mascot", "tile": "m", "order": ["sleepy.webp", "alarmed.webp", "wave.webp", "happy.webp", "focused.webp", "snooze.webp", "bored.webp", "confused.webp"], "files": {
+      "alarmed.webp": {"name": "alarmed.webp", "blob": "a7aa9a19750b393d9c1c8b30189c5c1d", "size": 42596, "type": "image/webp"},
+      "bored.webp": {"name": "bored.webp", "blob": "2ac188d5cb6e3e4247da29c34d5f5c92", "size": 34652, "type": "image/webp"},
+      "confused.webp": {"name": "confused.webp", "blob": "72bc609029f34aae8e3cd714ebf444bf", "size": 37268, "type": "image/webp"},
+      "focused.webp": {"name": "focused.webp", "blob": "181c70bde11f88b3bb07ddfafa4ef6fd", "size": 37080, "type": "image/webp"},
+      "happy.webp": {"name": "happy.webp", "blob": "a7ba6a0ad442e997026ce78f6b13e5e6", "size": 36630, "type": "image/webp"},
+      "sleepy.webp": {"name": "sleepy.webp", "blob": "140bd01c54a53d5250cb09c806826029", "size": 35634, "type": "image/webp"},
+      "snooze.webp": {"name": "snooze.webp", "blob": "d9cc292ab8333b7c58efffdf7574b0f8", "size": 38080, "type": "image/webp"},
+      "wave.webp": {"name": "wave.webp", "blob": "fdbe3c9477d2284399fdd5091a922759", "size": 38992, "type": "image/webp"}
+    }}
+  },
+  "blobs": {},
+  "docs": {"readme": "project/README.md", "sections": []},
+  "lastChange": {"by": "1elevenop", "at": "2026-11-26T23:10:00Z", "via": "Claude Code · 1elevenop/Epoch@e09eb43", "note": "First build from src/styles, core/theme.js and BLUEPRINT §10"}
+}

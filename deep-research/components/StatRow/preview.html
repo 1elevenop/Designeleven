@@ -1,0 +1,12 @@
+<!-- @dsCard group="Evidence" height=110 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>StatRow — preview</title></head>
+<body>
+<div id="root" class="dr-row"></div>
+<script>
+  var D = window.DR, R = React, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(D.StatRow, { stats: [{ value: '[00]', label: 'Total market' }, { value: '[00]', label: 'Reachable' }, { value: '[00]', label: 'Year-1 target', accent: true }] }));
+</script>
+</body>
+</html>
