@@ -6,6 +6,7 @@ Permanent home for Jaydeep's design systems. Each folder holds one system.
 |---|---|---|---|
 | `deep-research/` | Deep Research | Self-explaining, research-style documents | https://claude.ai/artifact/Q5N7ziavmV894QfmyNZ8hc |
 | `epoch/` | Epoch | Android alarm, timer and focus app UI | https://claude.ai/artifact/WM5AFwiXb4rZWoJtXBHaoX |
+| `echoline/` | Echoline | Windows virtual audio cable manager (WPF), Light and Midnight | Built app: Virtual Cable repo, `manager/Echoline.Gui` |
 
 ## Inside each system
 
@@ -14,6 +15,7 @@ Permanent home for Jaydeep's design systems. Each folder holds one system.
 - `design-system.json` — system metadata
 - `components/` — one folder per component (`README.md` + `preview.html`) and a shared `bundle.css`
 - `fonts/` — where the system has them
+- `reference/` — the original brief, where kept
 
 ## Adding a new system
 

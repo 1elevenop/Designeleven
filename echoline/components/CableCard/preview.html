@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Echoline CableCard</title><link rel="stylesheet" href="../bundle.css"></head>
+<body>
+<!-- @dsCard group="Audio" subtitle="The main component" -->
+<section class="theme" data-theme="light"><p class="theme-name">Light</p>
+<div class="demo-col" style="max-width:1000px">
+<article class="card cable streaming">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Stream mix<span class="pill streaming">Streaming</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox" checked aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route live"><span class="port in"></span><span class="pulse"></span><span class="pulse"></span><span class="pulse"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="hold"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-17.5<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="hold"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-19.8<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val">0</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+<article class="card cable dim">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Voice chat<span class="pill problem">Problem</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox" checked aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  <div class="cable-note well"><span style="color:var(--bad)"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M21.73,18 L13.73,4 A2,2 0 0 0 10.25,4 L2.25,18 A2,2 0 0 0 4,21 L20,21 A2,2 0 0 0 21.73,18 M12,9 L12,13 M12,17 L12.01,17"/></svg></span><span class="t-muted">The driver stopped responding. Restart the cable.</span></div>
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route "><span class="port in"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val bad">3</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+<article class="card cable dim">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Spare<span class="pill off">Off</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox"  aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  <div class="cable-note well"><span><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12,2 L12,12 M18.4,6.6 A9,9 0 1 1 5.63,6.64"/></svg></span><span class="t-muted">This cable is off. Input and Output are hidden from Windows.</span></div>
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route off"><span class="port in"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val">0</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+</div>
+</section>
+<section class="theme" data-theme="midnight"><p class="theme-name">Midnight</p>
+<div class="demo-col" style="max-width:1000px">
+<article class="card cable streaming">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Stream mix<span class="pill streaming">Streaming</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox" checked aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route live"><span class="port in"></span><span class="pulse"></span><span class="pulse"></span><span class="pulse"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="hold"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-17.5<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="hold"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-19.8<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val">0</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+<article class="card cable dim">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Voice chat<span class="pill problem">Problem</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox" checked aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  <div class="cable-note well"><span style="color:var(--bad)"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M21.73,18 L13.73,4 A2,2 0 0 0 10.25,4 L2.25,18 A2,2 0 0 0 4,21 L20,21 A2,2 0 0 0 21.73,18 M12,9 L12,13 M12,17 L12.01,17"/></svg></span><span class="t-muted">The driver stopped responding. Restart the cable.</span></div>
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route "><span class="port in"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val bad">3</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+<article class="card cable dim">
+  <div class="cable-head">
+    <div>
+      <div class="cable-name">Spare<span class="pill off">Off</span></div>
+      <div class="cable-format t-mono">48 000 Hz · 24-bit · Stereo</div>
+    </div>
+    <div class="cable-actions">
+      <label class="switch" title="Switch the cable on or off"><input type="checkbox"  aria-label="Cable on"><span class="track"></span></label>
+      <span class="sep"></span>
+      <button class="btn btn-icon" aria-label="Restart" title="Restart the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M21,12 A9,9 0 1 1 12,3 C14.52,3 16.93,4 18.74,5.74 L21,8 M21,3 L21,8 L16,8"/></svg></button>
+      <button class="btn btn-icon" aria-label="Settings" title="Cable settings"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,5 L3,5 M12,19 L3,19 M14,3 L14,7 M16,17 L16,21 M21,12 L12,12 M21,19 L16,19 M21,5 L14,5 M8,10 L8,14 M8,12 L3,12"/></svg></button>
+      <button class="btn btn-icon danger" aria-label="Remove" title="Remove the cable"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M10,11 L10,17 M14,11 L14,17 M19,6 L19,20 A2,2 0 0 1 17,22 L7,22 A2,2 0 0 1 5,20 L5,6 M3,6 L21,6 M8,6 L8,4 A2,2 0 0 1 10,2 L14,2 A2,2 0 0 1 16,4 L16,6"/></svg></button>
+    </div>
+  </div>
+  <div class="cable-note well"><span><svg class="ic" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12,2 L12,12 M18.4,6.6 A9,9 0 1 1 5.63,6.64"/></svg></span><span class="t-muted">This cable is off. Input and Output are hidden from Windows.</span></div>
+  <div class="cable-route">
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3,12 L13,12 M9,8 L13,12 L9,16 M15,4 L18,4 A3,3 0 0 1 21,7 L21,17 A3,3 0 0 1 18,20 L15,20"/></svg><span class="caps sm">Playback device</span></div><div class="dev">Stream mix Input</div><div class="apps">Spotify, Discord</div></div>
+    <div class="route off"><span class="port in"></span><span class="port out"></span><span class="chip">10.7 ms</span></div>
+    <div class="port-box well"><div class="label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M9,4 L6,4 A3,3 0 0 0 3,7 L3,17 A3,3 0 0 0 6,20 L9,20 M11,12 L21,12 M17,8 L21,12 L17,16"/></svg><span class="caps sm">Recording device</span></div><div class="dev">Stream mix Output</div><div class="apps">OBS Studio</div></div>
+  </div>
+  <div class="cable-levels">
+    <div class="head"><span class="caps">Level</span><span>Measured at Input. Output carries the same samples.</span></div>
+    <div class="meter-row"><span class="ch">L</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div><div class="meter-row"><span class="ch">R</span><div class="meter" role="img" aria-label="level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="db">-inf<span> dB</span></span></div>
+  </div>
+  <div class="cable-foot">
+    <span class="fig"><span class="caps">Added latency</span><span class="val">10.7 ms</span></span>
+    <span class="fig"><span class="caps">Dropouts</span><span class="val">0</span></span>
+    <span class="fig"><span class="caps">Uptime</span><span class="val">02:14:09</span></span>
+    <span class="id">ROOT\MEDIA\0001</span>
+  </div>
+</article>
+</div>
+</section>
+</body></html>
