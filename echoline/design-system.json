@@ -1,0 +1,14 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {"v": 1, "at": "2026-12-06T00:00:00Z"},
+  "title": "Echoline",
+  "namespace": "Echoline",
+  "libraries": [],
+  "sections": {},
+  "groups": [],
+  "assetGroups": {},
+  "blobs": {},
+  "docs": {"readme": "README.md", "sections": ["reference/brief.md", "wpf/README.md"]},
+  "lastChange": {"by": "Jaydeep", "at": "2026-12-06T00:00:00Z", "via": "Claude project thread", "note": "Built from the shipped Echoline manager app (Virtual Cable repo)"}
+}
