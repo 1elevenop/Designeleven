@@ -7,6 +7,7 @@ Permanent home for Jaydeep's design systems. Each folder holds one system.
 | `deep-research/` | Deep Research | Self-explaining, research-style documents | https://claude.ai/artifact/Q5N7ziavmV894QfmyNZ8hc |
 | `epoch/` | Epoch | Android alarm, timer and focus app UI | https://claude.ai/artifact/WM5AFwiXb4rZWoJtXBHaoX |
 | `echoline/` | Echoline | Windows virtual audio cable manager (WPF), Light and Midnight | Built app: Virtual Cable repo, `manager/Echoline.Gui` |
+| `sageledger/` | Sage Ledger | Flat sage, yellow and olive system for money and stock apps (YUG Business Desk), Sage and Olive | Reference images in `sageledger/reference/` + YUG Business Desk artifact |
 
 ## Inside each system
 

@@ -18,3 +18,5 @@ Add an entry to `sync.json` and a row to the table in `README.md`.
 ## Not artifact-backed
 
 `echoline/` is copied from the Echoline app in the Virtual Cable repo (`manager/Echoline.Gui`, `docs/brand`), not from an artifact, so it has no entry in `sync.json`. Refresh it by copying the theme, control and font files again.
+
+`sageledger/` is also not artifact-backed. It was built from two reference images and the YUG Business Desk app. Edit it here directly.
